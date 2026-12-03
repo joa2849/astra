@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>태양계 3D | 우주과학 탐험대</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Three.js 불러올 주소 (설정값만, 코드 아님) -->
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body class="page-3d">
+  <header>
+    <h1><a class="logo" href="index.html">🚀 우주과학 탐험대</a></h1>
+    <nav>
+      <a href="index.html">홈</a>
+      <a href="solar.html">태양계</a>
+      <a href="solar3d.html" class="active">태양계 3D</a>
+    </nav>
+  </header>
+
+  <!-- 3D 우주 공간 -->
+  <section class="space-stage" id="space-stage">
+    <!-- 불러오는 중 -->
+    <div class="space-loading" id="space-loading">
+      <div class="loading-orbit"><span></span></div>
+      <p id="space-loading-text">우주를 만드는 중이에요…</p>
+    </div>
+
+    <!-- 행성 이름표 -->
+    <div class="space-labels" id="space-labels"></div>
+
+    <!-- 위: 행성 바로 가기 -->
+    <div class="space-bar" id="space-bar"></div>
+
+    <!-- 오른쪽: 선택한 행성 정보 -->
+    <aside class="space-info" id="space-info" hidden>
+      <button type="button" class="popup-close" id="space-info-close" aria-label="닫기">✕</button>
+      <p class="space-info-type" id="space-info-type"></p>
+      <h2 id="space-info-name"></h2>
+      <p id="space-info-desc"></p>
+      <ul class="facts" id="space-info-facts"></ul>
+    </aside>
+
+    <!-- 아래: 조작 패널 -->
+    <div class="space-controls">
+      <button type="button" class="ctrl-btn" id="btn-pause" aria-label="일시정지">⏸</button>
+      <label class="ctrl-speed">
+        <span>속도</span>
+        <input type="range" id="speed" min="0" max="200" step="1" value="20">
+        <output id="speed-value">20일/초</output>
+      </label>
+      <label class="ctrl-check"><input type="checkbox" id="toggle-orbits" checked> 궤도</label>
+      <label class="ctrl-check"><input type="checkbox" id="toggle-labels" checked> 이름표</label>
+      <button type="button" class="ctrl-btn wide" id="btn-reset">🔭 전체 보기</button>
+    </div>
+
+    <p class="space-hint">🖱️ 드래그: 회전 · 휠: 확대/축소 · 오른쪽 드래그: 이동 · 행성 클릭: 따라가기<br>※ 행성의 크기와 거리는 보기 쉽게 줄인 것으로, 실제 비율과 달라요.</p>
+  </section>
+
+  <footer>
+    &copy; 2026 우주과학 탐험대. All rights reserved.
+  </footer>
+
+  <script src="js/solar3d.js"></script>
+</body>
+</html>

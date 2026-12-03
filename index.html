@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>우주과학 탐험대</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1><a class="logo" href="index.html">🚀 우주과학 탐험대</a></h1>
+    <nav>
+      <a href="index.html" class="active">홈</a>
+      <a href="solar.html">태양계</a>
+      <a href="solar3d.html">태양계 3D</a>
+      <a href="#about">소개</a>
+      <a href="#topics">탐구 주제</a>
+      <a href="#news">우주 상식</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h2>끝없는 <span>우주</span>로 떠나 볼까요?</h2>
+    <p>태양계부터 은하, 블랙홀까지 우주의 비밀을 함께 탐험해요.</p>
+    <a class="btn" href="#topics">탐험 시작하기</a>
+  </div>
+
+  <div class="layout">
+    <main>
+      <section id="about">
+        <h2>소개</h2>
+        <p>우주과학 탐험대는 별, 행성, 은하처럼 우주에 있는 모든 것을 쉽고 재미있게 알려 주는 홈페이지입니다. 오른쪽 문제 카드로 배운 내용을 확인해 보세요.</p>
+      </section>
+
+      <section id="topics">
+        <h2>탐구 주제</h2>
+        <div class="cards">
+          <a class="card card-link" href="solar.html">
+            <div class="icon">☀️</div>
+            <h3>태양계</h3>
+            <p>태양과 8개의 행성, 위성과 소행성이 어떻게 움직이는지 알아봅니다.</p>
+            <p class="more">자세히 보기 →</p>
+          </a>
+          <div class="card">
+            <div class="icon">⭐</div>
+            <h3>별의 일생</h3>
+            <p>별이 태어나고, 빛나고, 마지막을 맞는 과정을 알아봅니다.</p>
+          </div>
+          <div class="card">
+            <div class="icon">🌌</div>
+            <h3>은하와 우주</h3>
+            <p>우리은하와 수많은 은하, 넓어지는 우주를 알아봅니다.</p>
+          </div>
+          <div class="card">
+            <div class="icon">🕳️</div>
+            <h3>블랙홀</h3>
+            <p>빛조차 빠져나올 수 없는 신비한 천체를 알아봅니다.</p>
+          </div>
+          <div class="card">
+            <div class="icon">🛰️</div>
+            <h3>우주 탐사</h3>
+            <p>인공위성, 탐사선, 우주정거장으로 우주를 조사하는 방법을 알아봅니다.</p>
+          </div>
+          <div class="card">
+            <div class="icon">🌙</div>
+            <h3>달</h3>
+            <p>달의 모양이 바뀌는 까닭과 일식·월식을 알아봅니다.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="news">
+        <h2>우주 상식</h2>
+        <div class="cards">
+          <div class="card">
+            <h3>빛의 속도</h3>
+            <p>빛은 1초에 약 30만 km를 갑니다. 태양빛이 지구에 닿는 데는 약 8분 20초가 걸려요.</p>
+          </div>
+          <div class="card">
+            <h3>1광년</h3>
+            <p>빛이 1년 동안 가는 거리로, 약 9조 4600억 km입니다.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 오른쪽 사이드바: 문제 카드 -->
+    <aside>
+      <h2>🧩 우주 퀴즈</h2>
+      <p class="score">맞힌 문제: <strong id="score">0</strong> / <span id="total">0</span></p>
+      <div id="quiz-list"></div>
+      <button class="reset" id="reset">다시 풀기</button>
+    </aside>
+  </div>
+
+  <footer>
+    &copy; 2026 우주과학 탐험대. All rights reserved.
+  </footer>
+
+  <script src="js/quiz-data.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>
